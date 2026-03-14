@@ -1,0 +1,44 @@
+{
+	"name": "@cesarechazu/directus-extension-responsive-tabs",
+	"description": "Responsive group interface for Directus with tabs on desktop and configurable mobile behavior.",
+	"icon": "tab_group",
+	"version": "1.0.0",
+	"license": "MIT",
+	"author": {
+		"email": "cesarechazu@gmail.com",
+		"name": "cesar"
+	},
+	"keywords": [
+		"directus",
+		"directus-extension",
+		"directus-extension-interface",
+		"tabs",
+		"accordion",
+		"responsive",
+		"group"
+	],
+	"type": "module",
+	"files": [
+		"dist"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"directus:extension": {
+		"type": "interface",
+		"path": "dist/index.js",
+		"source": "src/index.js",
+		"host": "^11.0.0"
+	},
+	"scripts": {
+		"build": "directus-extension build",
+		"dev": "directus-extension build -w --no-minify",
+		"link": "directus-extension link",
+		"validate": "directus-extension validate"
+	},
+	"devDependencies": {
+		"@directus/extensions-sdk": "13.0.4",
+		"vue": "^3.5.13",
+		"vue-i18n": "^9.14.5"
+	}
+}

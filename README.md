@@ -2,6 +2,8 @@
 
 Responsive group interface for Directus that shows tabs on desktop and switches to a configurable mobile layout on smaller screens.
 
+![Responsive Tabs preview](https://raw.githubusercontent.com/cesarechazu/directus-extension-responsive-tabs/main/img/Tabs.gif)
+
 ## Features
 
 - Tabs on desktop
@@ -43,6 +45,8 @@ npm run link
 - Local type: `group`
 
 ## Options
+
+![Responsive Tabs options](https://raw.githubusercontent.com/cesarechazu/directus-extension-responsive-tabs/main/img/options.png)
 
 ### Mobile Mode
 

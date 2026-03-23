@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog.
 
+## [1.0.1] - 2026-03-22
+
+### Changed
+
+- Added animated and options images to the README using raw GitHub asset URLs.
+
 ## [1.0.0] - 2026-03-14
 
 ### Added

@@ -2,7 +2,7 @@
 	"name": "@cesarechazu/directus-extension-responsive-tabs",
 	"description": "Responsive group interface for Directus with tabs on desktop and configurable mobile behavior.",
 	"icon": "tab_group",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"license": "MIT",
 	"author": {
 		"email": "cesarechazu@gmail.com",
